@@ -1,0 +1,70 @@
+# Xcode
+.DS_Store
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+Packages/
+Package.resolved
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Xcode Workspace
+xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Xcode project user files
+*.xcuserdatad
+*/xcuserdata/
+
+# JetBrains
+.idea/
+
+# VSCode
+.vscode/
+
+# macOS
+*.swp
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Temporary files
+*~
+*.tmp
+
+# Logs
+*.log
+
+# Keep xcshareddata (schemes) in source control
+!**/xcshareddata/**

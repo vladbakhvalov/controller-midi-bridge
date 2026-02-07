@@ -19,7 +19,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		66E5A9932F36DA880036C0BD /* ControllerMidiBridge */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = ControllerMidiBridge; sourceTree = BUILT_PRODUCTS_DIR; };
+		66E5A9932F36DA880036C0BD /* ControllerMidiBridge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ControllerMidiBridge.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -52,7 +52,7 @@
 		66E5A9942F36DA880036C0BD /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				66E5A9932F36DA880036C0BD /* ControllerMidiBridge */,
+				66E5A9932F36DA880036C0BD /* ControllerMidiBridge.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -79,8 +79,8 @@
 			packageProductDependencies = (
 			);
 			productName = ControllerMidiBridge;
-			productReference = 66E5A9932F36DA880036C0BD /* ControllerMidiBridge */;
-			productType = "com.apple.product-type.tool";
+			productReference = 66E5A9932F36DA880036C0BD /* ControllerMidiBridge.app */;
+			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
@@ -249,6 +249,8 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = ControllerMidiBridge/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.twant.ControllerMidiBridge;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
@@ -260,6 +262,8 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = ControllerMidiBridge/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.twant.ControllerMidiBridge;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
